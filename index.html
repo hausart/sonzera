@@ -26,8 +26,20 @@
     <link rel="stylesheet" href="mobile-overrides.css" />
     <link rel="stylesheet" href="hero-graphic.css" />
     <link rel="stylesheet" href="nav-overrides.css" />
+    <link rel="stylesheet" href="loader.css" />
   </head>
   <body>
+    <div class="site-loader" id="site-loader" role="status" aria-live="polite" aria-label="Carregando Sonzera Beer Pub">
+      <div class="loader-curtain" aria-hidden="true"></div>
+      <div class="loader-center">
+        <div class="loader-cup" aria-hidden="true">
+          <div class="loader-liquid"></div>
+          <div class="loader-foam"></div>
+          <div class="loader-highlight"></div>
+        </div>
+        <span class="loader-label">Servindo Sonzera</span>
+      </div>
+    </div>
     <header class="site-header" id="top">
       <div class="header-inner">
         <a class="brand" href="#top" aria-label="Sonzera Beer Pub">
