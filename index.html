@@ -30,15 +30,7 @@
   </head>
   <body>
     <div class="site-loader" id="site-loader" role="status" aria-live="polite" aria-label="Carregando Sonzera Beer Pub">
-      <div class="loader-curtain" aria-hidden="true"></div>
-      <div class="loader-center">
-        <div class="loader-cup" aria-hidden="true">
-          <div class="loader-liquid"></div>
-          <div class="loader-foam"></div>
-          <div class="loader-highlight"></div>
-        </div>
-        <span class="loader-label">Servindo Sonzera</span>
-      </div>
+      <canvas id="site-loader-canvas" aria-hidden="true"></canvas>
     </div>
     <header class="site-header" id="top">
       <div class="header-inner">
@@ -137,6 +129,7 @@
     </main>
 
     <footer><img src="assets/logo-footer.svg" alt="Sonzera Beer Pub" /><p>Todos os direitos reservados a Sonzera Beer Pub @ 2023.</p><p class="footer-credit">Desenvolvido por: <a href="https://haus.art.br" target="_blank" rel="noreferrer">haus.art.br</a></p></footer>
+    <script src="loader.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

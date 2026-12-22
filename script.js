@@ -1,16 +1,6 @@
 const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.primary-nav');
 const siteHeader = document.querySelector('.site-header');
-const siteLoader = document.querySelector('#site-loader');
-
-if (siteLoader) {
-  const finishLoader = () => {
-    siteLoader.classList.add('is-finished');
-    window.setTimeout(() => siteLoader.remove(), 500);
-  };
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) finishLoader();
-  else window.setTimeout(finishLoader, 3500);
-}
 
 const syncHeaderState = () => siteHeader?.classList.toggle('is-scrolled', window.scrollY > 24);
 window.addEventListener('scroll', syncHeaderState, { passive: true });
